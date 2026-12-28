@@ -1,5 +1,5 @@
 // Multi Meter Tracker — Service Worker (MT510MO001)
-const CACHE = "MT#006-v1";
+const CACHE = "MT#007-v1";
 const ASSETS = [
   "./", "./index.html", "./manifest.json",
   "./icons/icon-192.png", "./icons/icon-512.png",
